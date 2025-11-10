@@ -1,0 +1,22 @@
+# Gradient boosting libraries (with GPU support)
+# For CPU-only: xgboost, lightgbm
+# For GPU support (requires CUDA):
+xgboost[gpu]>=1.7.6
+lightgbm[gpu]>=3.3.0
+
+
+# Core scientific computing packages
+numpy
+pandas
+
+# PyTorch for deep learning
+torch
+torchvision
+# Scikit-learn for machine learning models and utilities
+scikit-learn
+
+
+# Additional dependencies that might be needed
+matplotlib
+seaborn
+tqdm
